@@ -27,7 +27,7 @@ Therefore, photo metadata is critical to photo and related business. IPTC has sp
 
 ### The Evolution of IPTC Photo Metadata
 
-The IPTC - [www.iptc.org](www.iptc.org) - is a body of content providers and system vendors from the news industry and has defined standards for metadata about news since 1979. Since the mid 1990’s IPTC metadata are have been quite popular for photos as they were adopted by Adobe Photoshop at this time. The IPTC Photo Metadata Standard defining the Core and Extension metadata schemas is the second generation of IPTC photo metadata.
+The IPTC - [iptc.org](https://www.iptc.org) - is a body of content providers and system vendors from the news industry and has defined standards for metadata about news since 1979. Since the mid 1990’s IPTC metadata are have been quite popular for photos as they were adopted by Adobe Photoshop at this time. The IPTC Photo Metadata Standard defining the Core and Extension metadata schemas is the second generation of IPTC photo metadata.
 
 IPTC’s older standard for metadata, the Information Interchange Model (IIM), was issued in 1991 and defined a set of metadata properties and a data format to embed the metadata values into image files. In the early nineties a subset of this IIM was adopted as the well-known “IPTC Fields by Adobe Photoshop and can be embedded into JPEG, TIFF and PSD files since then.
 
@@ -41,6 +41,6 @@ After development over two decades IPTC Photo Metadata can be embedded in the fo
 
 - IPTC Extension fields can be embedded only in XMP format.
 
-To help users, the IPTC collects information from software vendors on their support for IPTC Photo Metadata. Find out more at [www.iptc.org/photometadata](www.iptc.org/photometadata).
+To help users, the IPTC collects information from software vendors on their support for IPTC Photo Metadata. Find out more at [iptc.org/photometadata](https://www.iptc.org/photometadata).
 
 Be aware that IPTC Core and IPTC Extension fields can be saved as XMP “sidecar files” for camera Raw files and those file formats which do not support embedded metadata.
