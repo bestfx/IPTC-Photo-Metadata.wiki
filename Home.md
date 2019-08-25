@@ -1,4 +1,4 @@
-# Welcome to the IPTC-Photo-Metadata wiki
+# Welcome to the IPTC Photo Metadata wiki
 This document is designed to familiarize photographers, photo editors and metadata managers with the use of the IPTC Photo Metadata Standard. It provides a short guideline on the use and semantics of each IPTC field (link).
 
 The User Guide groups fields according to their category of use:
